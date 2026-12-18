@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="rdl_verificar_precio.Systray">
+        <div class="o_rdl_verificar_precio_systray d-flex align-items-center">
+            <button type="button" class="btn btn-link text-reset border-0 px-3 py-1" title="Verificar precio"
+                    aria-label="Verificar precio" t-on-click="() => this.abrir()">
+                <i class="fa fa-lg fa-tag"/>
+            </button>
+        </div>
+    </t>
+</templates>
