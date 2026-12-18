@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
+    <!--
+        1.0.2: el mismo marcado que los íconos de la barra de Odoo (visto en la 17): botón con «o_nav_entry» y «border-0», como
+        web.BurgerMenu; la barra le da a «.o_main_navbar .o_nav_entry» el color, el tamaño y el espaciado de mensajes y actividades.
+        El ícono, «fa fa-lg» como el de actividades. Sin «btn» ni «text-reset», que lo dejaban gris oscuro.
+    -->
     <t t-name="rdl_verificar_precio.Systray">
-        <div class="o_rdl_verificar_precio_systray d-flex align-items-center">
-            <button type="button" class="btn btn-link text-reset border-0 px-3 py-1" title="Verificar precio"
-                    aria-label="Verificar precio" t-on-click="() => this.abrir()">
-                <i class="fa fa-lg fa-tag"/>
+        <div class="o_rdl_verificar_precio_systray">
+            <button type="button" class="o_nav_entry border-0" title="Verificar precio" aria-label="Verificar precio"
+                    t-on-click="() => this.abrir()">
+                <i class="fa fa-lg fa-tag" role="img" aria-label="Verificar precio"/>
             </button>
         </div>
     </t>

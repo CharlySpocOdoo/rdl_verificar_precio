@@ -1,5 +1,17 @@
 # CHANGELOG — rdl_verificar_precio
 
+## 18.0.1.0.2 (2026-12-18)
+
+**Lo pidió Charly** tras instalar la 1.0.1 en pruebas (chat del Coordinador de Odoo, 2026-12-18): «ya lo instalé en pruebas y funciona perfecto, solo el ícono casi no se ve». La etiqueta salía gris oscuro sobre la barra morada; los íconos de mensajes y actividades salen blancos.
+
+**Cambio:** solo `static/src/verificar_precio/systray.xml`.
+- El botón ahora usa el mismo marcado que los íconos de la barra (visto en el código de la 17): clase `o_nav_entry` con `border-0`, como `web.BurgerMenu`. La barra le da a `.o_main_navbar .o_nav_entry` el color, el tamaño y el espaciado de los demás íconos.
+- Se quitaron `btn`, `btn-link` y `text-reset`, que lo dejaban gris oscuro, y el espaciado propio (`px-3 py-1`).
+- El ícono sigue siendo `fa fa-lg fa-tag`, del mismo tamaño que el de actividades (`fa fa-lg fa-clock-o`).
+- Lo demás queda igual. No hay cambio de Python: se Actualiza sin reiniciar (`INSTALAR-v3.md`).
+
+**Respaldo de la 1.0.1** de la carpeta de Charly: `odoo-modulos/respaldos/rdl_verificar_precio/20261218T190551Z/`.
+
 ## 18.0.1.0.1 (2026-12-18)
 
 **Lo pidió Charly** (chat del Coordinador de Odoo, 2026-12-18): «sí, que salgan todas las empresas palomeadas y que también salgan todas las listas de precios activas para las empresas palomeadas». La 1.0.0 no se llegó a instalar.
